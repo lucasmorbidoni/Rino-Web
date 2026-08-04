@@ -2,12 +2,11 @@
     width: 120px;
 }
 
-nav {
+.navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-}
-.navbar {
+
   background-color: white;
   box-shadow: 0 2px 8px rgba(0,0,0,0.08);
   padding: 20px 40px;
@@ -20,4 +19,9 @@ body {
 .menu {
   display: flex;
   gap: 30px;
+}
+
+.cart {
+  font-size: 28px;
+  cursor: pointer;
 }

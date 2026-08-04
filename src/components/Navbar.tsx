@@ -3,7 +3,7 @@ import logo from "../assets/Rino logo circular.png";
 
 function Navbar() {
   return (
-    <nav>
+    <nav className="navbar">
       <div className="logo">
         <img src={logo} alt="Logo de Rino" />
       </div>
@@ -15,8 +15,8 @@ function Navbar() {
         <a href="#">Nosotros</a>
       </div>
 
-      <div>
-        <img src="imagen" alt="🛒 " />
+      <div className="cart">
+        🛒
       </div>
     </nav>
   );
